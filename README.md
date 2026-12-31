@@ -5,5 +5,6 @@ My hands-on notes and Java implementations for learning low-level design and pre
 ## SOLID principles
 
 - [Single Responsibility Principle (SRP)](srp/README.md)
+- [Open/Closed Principle (OCP)](ocp/README.md)
 
 Learning approach: understand the problem, write the bad design, identify the violation, refactor, and practise.
